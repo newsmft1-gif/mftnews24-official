@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MFT News 24</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+/* HEADER */
+header{
+    background:#0a1f44;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+header h1{
+    margin:0;
+    font-size:28px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#ffd700;
+}
+
+/* NEWS TICKER */
+.ticker{
+    background:#c40000;
+    color:white;
+    overflow:hidden;
+    white-space:nowrap;
+    padding:10px 0;
+}
+.ticker p{
+    display:inline-block;
+    padding-left:100%;
+    animation:ticker 20s linear infinite;
+}
+@keyframes ticker{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-100%);}
+}
+
+/* MAIN CONTENT */
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px 0;
+}
+
+.news-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+.card:hover{
+    transform:scale(1.02);
+}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.card-content{
+    padding:15px;
+}
+.card-content h3{
+    margin:0 0 10px 0;
+}
+.card-content p{
+    color:#555;
+}
+
+/* FOOTER */
+footer{
+    background:#0a1f44;
+    color:white;
+    padding:20px;
+    text-align:center;
+    margin-top:40px;
+}
+footer a{
+    color:#ffd700;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MFT NEWS 24</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">World</a>
+        <a href="#">Politics</a>
+        <a href="#">Business</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<div class="ticker">
+    <p>
+        🔴 Breaking: Global Leaders Meet for Peace Talks |
+        🌍 UN Calls for Climate Action |
+        💰 World Markets Show Strong Recovery |
+        ⚖️ International Court Issues New Ruling |
+        🛰️ Tech Giants Launch New AI Innovation
+    </p>
+</div>
+
+<div class="container">
+    <h2>Latest World News</h2>
+
+    <div class="news-grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc" alt="">
+            <div class="card-content">
+                <h3>US President Addresses Global Economy</h3>
+                <p>The President delivered a strong message about economic growth and global partnerships in a major summit.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1580128637393-5e9f5f1f8e32" alt="">
+            <div class="card-content">
+                <h3>European Leaders Discuss Climate Change</h3>
+                <p>European Union officials gathered to accelerate climate action and renewable energy projects.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6" alt="">
+            <div class="card-content">
+                <h3>Middle East Peace Negotiations Continue</h3>
+                <p>Diplomatic talks aim to reduce tensions and promote stability across the region.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541872703-74c5e44368f9" alt="">
+            <div class="card-content">
+                <h3>Asia Economic Forum Highlights Innovation</h3>
+                <p>Technology and trade were central topics at the annual economic forum in Asia.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4" alt="">
+            <div class="card-content">
+                <h3>Africa Development Summit 2026</h3>
+                <p>Leaders discussed infrastructure, digital growth, and investment opportunities across Africa.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 MFT News 24 - All Rights Reserved</p>
+    <p>Email: <a href="mailto:newsmft1@gmail.com">newsmft1@gmail.com</a></p>
+    <p>Global News | Trusted Source | 24/7 Updates</p>
+</footer>
+
+</body>
+</html>
